@@ -14,3 +14,12 @@ The finite-field character sum is defined directly from this equation and does n
 - [C++17 source](n9_exact.cpp) and [execution output](n9_exact_results.txt)
 
 The Hodge conjecture for the specific square and sixth power is not claimed proved. Geometric model identification, specialization and the full dependency chain require separate verification. No formal proof or Lean files are included in this release.
+
+## Formula notes, 2026-12-02 (LV.17–24)
+
+- [Picard rank and parity](picard-parity-reduction.md)
+- [Middle exterior and trace tests](middle-exterior-trace.md)
+- [Pell–Wronskian obstruction](pell-wronskian-obstruction.md)
+- [Singular graph obstruction](singular-graph-obstruction.md)
+
+These are preliminary formula notes with explicit scope; no new Lean pass or main theorem closure is claimed.

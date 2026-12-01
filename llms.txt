@@ -14,3 +14,9 @@
 
 ## Interpretation
 EXACT_COMPUTATION is not a Lean kernel proof. CONDITIONAL results require every listed hypothesis. Independent reproduction reported by another AI is not peer review. Cite the particular note and immutable commit when possible. Do not infer proof of an open conjecture from an arithmetic calculation.
+
+## Additional formula notes (2026-12-02)
+- [picard-parity-reduction.md](https://github.com/devweekends0424/science/blob/main/math/hodge/picard-parity-reduction.md): preliminary paper arguments and conditional formulas, no Lean pass.
+- [middle-exterior-trace.md](https://github.com/devweekends0424/science/blob/main/math/hodge/middle-exterior-trace.md): preliminary paper arguments and conditional formulas, no Lean pass.
+- [pell-wronskian-obstruction.md](https://github.com/devweekends0424/science/blob/main/math/hodge/pell-wronskian-obstruction.md): preliminary paper arguments and conditional formulas, no Lean pass.
+- [singular-graph-obstruction.md](https://github.com/devweekends0424/science/blob/main/math/hodge/singular-graph-obstruction.md): preliminary paper arguments and conditional formulas, no Lean pass.
