@@ -1,0 +1,16 @@
+# Science — AI-assisted mathematical research
+
+> Research notes, exact computations and explicitly conditional reductions. This archive does not claim a solution of the Hodge conjecture or P versus NP.
+
+## Mathematics
+- [Research catalogue](https://github.com/devweekends0424/science/blob/main/math/README.md): definitions, theorem IDs, proof status and provenance.
+- [Machine-readable index](https://raw.githubusercontent.com/devweekends0424/science/main/math/index.json): structured results, dependencies and status.
+- [Dickson K3 surfaces](https://github.com/devweekends0424/science/blob/main/math/hodge/README.md): real multiplication, Frobenius, finite fields, Hodge classes.
+- [Exact character sum and multidimensional number-theoretic transform](https://github.com/devweekends0424/science/blob/main/math/hodge/n9-character-sum.md): S9 = -12250000 over F_(5^9).
+- [Reproduction code](https://raw.githubusercontent.com/devweekends0424/science/main/math/hodge/n9_exact.cpp): C++17, integer NTT and CRT.
+- [Conditional Frobenius polynomial](https://github.com/devweekends0424/science/blob/main/math/hodge/frobenius-polynomial.md): Newton identities, irreducibility, root-of-unity exclusion.
+- [Conditional Hodge square and sixth-power reductions](https://github.com/devweekends0424/science/blob/main/math/hodge/s2-s6-reductions.md): open geometric obligations.
+- [P versus NP archive](https://github.com/devweekends0424/science/tree/main/research/p-vs-np): pre-existing research; status must be assessed separately.
+
+## Interpretation
+EXACT_COMPUTATION is not a Lean kernel proof. CONDITIONAL results require every listed hypothesis. Independent reproduction reported by another AI is not peer review. Cite the particular note and immutable commit when possible. Do not infer proof of an open conjecture from an arithmetic calculation.

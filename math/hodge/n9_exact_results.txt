@@ -1,0 +1,18 @@
+field q=5 generator=2
+fiber hist: 1:5
+n=1 q=5 residues=5,5 S=5 Smod7=5 S-q=0
+direct check PASS 5
+field q=125 generator=8
+fiber hist: 0:54 1:61 4:2 7:8
+n=3 q=125 residues=350,350 S=350 Smod7=0 S-q=225
+direct check PASS 350
+field q=15625 generator=5
+fiber hist: 0:6696 1:7812 4:2 7:1115
+n=6 q=15625 residues=51250,51250 S=51250 Smod7=3 S-q=35625
+field q=1953125 generator=7
+fiber hist: 0:837054 1:976561 4:2 7:139508
+n=9 q=1953125 residues=987750021,987750181 S=-12250000 Smod7=0 S-q=-14203125
+field q=1953125 generator=5
+fiber hist: 0:837054 1:976561 4:2 7:139508
+n=9 q=1953125 residues=987750021,987750181 S=-12250000 Smod7=0 S-q=-14203125
+independent field presentation PASS

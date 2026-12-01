@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the specific research note and commit when using this archive."
+title: "Science: AI-assisted mathematical research archive"
+type: software
+authors:
+  - name: "devweekends0424 (archive maintainer)"
+repository-code: "https://github.com/devweekends0424/science"
+abstract: "Research notes and exact computational certificates with explicit proof status; no general conjecture is claimed solved."
+keywords:
+  - Hodge conjecture
+  - K3 surfaces
+  - Dickson polynomials
+  - finite fields
+  - number-theoretic transform
+  - computational mathematics

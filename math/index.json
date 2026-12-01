@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-01",
+  "title": "GANITA mathematical research archive",
+  "language": "en",
+  "main_conjecture_proved": false,
+  "formal_verification_in_this_release": false,
+  "results": [
+    {
+      "id": "S26-N9-FFT-001",
+      "title": "Dickson finite-field character sum via additive convolution",
+      "path": "hodge/n9-character-sum.md",
+      "status": "PAPER_PROOF",
+      "keywords": [
+        "finite fields",
+        "Dickson polynomials",
+        "character sums",
+        "number-theoretic transform"
+      ],
+      "msc": [
+        "11T24",
+        "11T55"
+      ]
+    },
+    {
+      "id": "S26-N9-FIBER-001",
+      "title": "Dickson fiber multiplicities and Frobenius orbit counts",
+      "path": "hodge/n9-character-sum.md#fiber-multiplicities",
+      "status": "PAPER_PROOF",
+      "image_size": 1116071,
+      "orbit_count": 124027,
+      "multiplicity_one_orbits": 108521
+    },
+    {
+      "id": "S26-N9-EXACT-001",
+      "title": "Exact character sum over F_(5^9)",
+      "path": "hodge/n9-character-sum.md",
+      "status": "EXACT_COMPUTATION",
+      "characteristic": 5,
+      "extension_degree": 9,
+      "q": 1953125,
+      "S9": -12250000,
+      "S9_mod_7": 0,
+      "ntt_primes": [
+        1000000021,
+        1000000181
+      ],
+      "residues": [
+        987750021,
+        987750181
+      ],
+      "code": "hodge/n9_exact.cpp",
+      "output": "hodge/n9_exact_results.txt",
+      "independent_reproduction_reported": true,
+      "external_source_audited": false,
+      "lean_verified": false
+    },
+    {
+      "id": "S26-FROB-K-003",
+      "title": "Conditional Frobenius polynomial reconstruction",
+      "path": "hodge/frobenius-polynomial.md",
+      "status": "CONDITIONAL",
+      "s9": -14203125,
+      "e9": -1953125,
+      "depends_on": [
+        "S26-N9-EXACT-001",
+        "geometric trace identification",
+        "reciprocity and sparse traces",
+        "dimension 18"
+      ]
+    },
+    {
+      "id": "S26-FROB-005",
+      "title": "Sextic irreducibility and exclusion of normalized roots of unity",
+      "path": "hodge/frobenius-polynomial.md",
+      "status": "EXACT_COMPUTATION_AND_PAPER_PROOF",
+      "modulus": 17
+    },
+    {
+      "id": "S26-BOTH",
+      "title": "Conditional Hodge square and sixth-power determinant reductions",
+      "path": "hodge/s2-s6-reductions.md",
+      "status": "CONDITIONAL",
+      "msc": [
+        "14C30",
+        "14J28"
+      ],
+      "depends_on": [
+        "smooth proper K3 model",
+        "real multiplication",
+        "Hodge group description"
+      ]
+    },
+    {
+      "id": "HODGE-0A",
+      "title": "Hodge conjecture for the square of the specified K3 surface",
+      "status": "OPEN",
+      "path": "hodge/s2-s6-reductions.md"
+    },
+    {
+      "id": "S6-MAIN",
+      "title": "Hodge conjecture for the sixth power of the specified K3 surface",
+      "status": "OPEN",
+      "path": "hodge/s2-s6-reductions.md"
+    },
+    {
+      "id": "P-VS-NP-ARCHIVE",
+      "title": "Existing advice-resilience audit and P versus NP research",
+      "path": "../research/p-vs-np/README.md",
+      "status": "NOT_REAUDITED"
+    }
+  ]
+}
