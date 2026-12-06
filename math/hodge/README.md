@@ -23,3 +23,8 @@ The Hodge conjecture for the specific square and sixth power is not claimed prov
 - [Singular graph obstruction](singular-graph-obstruction.md)
 
 These are preliminary formula notes with explicit scope; no new Lean pass or main theorem closure is claimed.
+
+## S^6 conditional reductions
+
+- [Japanese research note v0.1](s6-conditional-reductions/README.md)
+- [English research note v0.2](s6-conditional-reductions/README.en.md) and [supplementary proofs](s6-conditional-reductions/SUPPLEMENT.en.md)
