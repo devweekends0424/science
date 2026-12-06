@@ -33,4 +33,4 @@ This general algebraic identity can constrain determinant square classes. Applyi
 
 HODGE-0A (square): OPEN. S6-MAIN (sixth power): OPEN. The general Hodge conjecture is not claimed solved.
 
-Provenance: distilled from GANITA's ChatGPT/Hydrogen/Codex research discussions, with independent arithmetic reproduction reported from Claude. These notes are deliberately limited to stated conditional reductions and do not assert priority or novelty.
+Provenance: distilled from ChatGPT/Hydrogen/Codex research discussions, with independent arithmetic reproduction reported from Claude. These notes are deliberately limited to stated conditional reductions and do not assert priority or novelty.

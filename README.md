@@ -1,6 +1,6 @@
 # science
 
-Independent AI-assisted mathematical research archive maintained by devweekends0424.
+Independent AI-assisted mathematical research archive.
 
 ## Mathematics
 

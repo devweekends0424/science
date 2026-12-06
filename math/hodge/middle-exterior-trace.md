@@ -41,4 +41,4 @@ If, additionally, $5^{-1}\varphi_5$ is a semilinear isometry inducing a generato
 
 An intersection-theoretic implementation must use the projected Frobenius graphs and the correct Tate normalization. A mod-five cycle need not lift to characteristic zero. No nonzero algebraic candidate, actual intersection number, comparison isomorphism or descent certificate is asserted in this note.
 
-Provenance: GANITA / Hydrogen / ChatGPT research exchange; standard orthogonal representation theory is an input, not a claim of new representation theory. The equations are supplied for independent checking, not as a novelty or proof-of-Hodge claim.
+Provenance: Hydrogen / ChatGPT research exchange; standard orthogonal representation theory is an input, not a claim of new representation theory. The equations are supplied for independent checking, not as a novelty or proof-of-Hodge claim.

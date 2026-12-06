@@ -43,4 +43,4 @@ The strict-transform chart equations for the blowup at $(s,X,Y)$ are:
 
 The exceptional equations are respectively $b^2=a,b^2=a,ab=1$; their indicated partial derivatives are nonzero. Global smooth proper model identification and the K3 cohomology assertions must still be audited. With $c^3+c^2-2c-1=0$, the proposed correspondence has equal $x,y$ and $t^2+t'^2-ctt'+c^2-4=0$. The two generic roots have sum $ct$, so the generic differential trace has the expected scalar $c$ on $dt\wedge dx/y$. Its global action and closure must be checked before invoking Hodge simplicity.
 
-Provenance: GANITA research discussions directed by the maintainer, with Hydrogen proposals and ChatGPT derivations/critique. This is a curated, non-peer-reviewed formula note; no claim of novelty or a completed Hodge-conjecture proof.
+Provenance: research discussions directed by the maintainer, with Hydrogen proposals and ChatGPT derivations/critique. This is a curated, non-peer-reviewed formula note; no claim of novelty or a completed Hodge-conjecture proof.

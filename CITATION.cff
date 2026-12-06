@@ -3,7 +3,7 @@ message: "Please cite the specific research note and commit when using this arch
 title: "Science: AI-assisted mathematical research archive"
 type: software
 authors:
-  - name: "devweekends0424 (archive maintainer)"
+  - name: "Archive maintainer"
 repository-code: "https://github.com/devweekends0424/science"
 abstract: "Research notes and exact computational certificates with explicit proof status; no general conjecture is claimed solved."
 keywords:

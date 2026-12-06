@@ -48,4 +48,4 @@ For any irreducible algebraic family of such solutions, one can work at its gene
 
 For $r=6$, $g>d+5$ holds for all $d\ge3$, independently of n. The obstruction concerns this principal-divisor construction on the specified stratum, not arbitrary cycles. Boundary marks, coincident abscissae, reducible curves, non-graph constructions and other pushforwards are not disposed of by this argument.
 
-Provenance: Hydrogen's curve/Hermite/Pell proposals in GANITA and ChatGPT's tangent-space obstruction; curated from the research exchange. No claim of priority, novelty, formal proof or Hodge-conjecture solution.
+Provenance: Hydrogen's curve/Hermite/Pell proposals and ChatGPT's tangent-space obstruction; curated from the research exchange. No claim of priority, novelty, formal proof or Hodge-conjecture solution.

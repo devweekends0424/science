@@ -34,4 +34,4 @@ since $k\ge e+o$. Again the difference is zero under the original inequality. At
 
 Consequently for r=6 and $d\ge3$, six-dimensional candidate pushforwards from these fixed multiplicity strata on the specified marked open locus cannot contribute to the exceptional determinant projection, by the support argument of the companion note. There is no need to impose the extra gluing conditions of the generalized Jacobian for this obstruction. The argument does not settle arbitrary reducible or boundary cycles, rational-function graphs, non-graph curves, or all deformation/lifting problems.
 
-Provenance: GANITA's Hydrogen proposal to use singularities and ChatGPT's compensating tangent-degree argument. This note records the conditional scope and explicit formulas for independent verification. No claimed Lean pass, novelty or solution of the Hodge conjecture.
+Provenance: Hydrogen's proposal to use singularities and ChatGPT's compensating tangent-degree argument. This note records the conditional scope and explicit formulas for independent verification. No claimed Lean pass, novelty or solution of the Hodge conjecture.

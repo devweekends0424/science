@@ -16,7 +16,7 @@ Updated 2026-12-02. English-first Markdown and JSON, with small reproducible sou
 
 PAPER_PROOF means an ordinary mathematical argument is supplied, not peer reviewed or formally verified. EXACT_COMPUTATION means a finite algorithm was executed with exact arithmetic; its implementation and assumptions remain auditable. CONDITIONAL means the conclusion depends on explicitly stated hypotheses. OPEN means no proof is asserted.
 
-Provenance: GANITA research directed by the repository maintainer; AI-assisted discussions with ChatGPT, Claude, Hydrogen and Codex. The present archive is a curated subset, not a claim of sole discovery or mathematical novelty. The N9 code was generated in ChatGPT and rerun on 2026-12-01. A separate Claude reproduction was reported by the maintainer; that source was not available for direct audit. No Lean execution is claimed for this release. No private repository or raw chat logs have been copied. Existing public P vs NP materials are linked, not re-audited here.
+Provenance: research directed by the archive maintainer; AI-assisted discussions with ChatGPT, Claude, Hydrogen and Codex. The present archive is a curated subset, not a claim of sole discovery or mathematical novelty. The N9 code was generated in ChatGPT and rerun on 2026-12-01. A separate Claude reproduction was reported by the maintainer; that source was not available for direct audit. No Lean execution is claimed for this release. No private repository or raw chat logs have been copied. Existing public P vs NP materials are linked, not re-audited here.
 
 ## Additional formula notes, 2026-12-02
 
