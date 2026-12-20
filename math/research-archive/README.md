@@ -4,7 +4,7 @@
 
 This archive contains selected research notes and small verification examples in algebraic geometry and analytic number theory. It includes conditional arguments, failed approaches, counterexamples to specific candidates, and corrections. It does not claim a resolution of the Hodge conjecture or the generalized Riemann hypothesis.
 
-Start with the topic index below. When reading a note, check its assumptions, scope, and verification record before relying on its conclusion. The archive contains no Lean source files or large computation datasets. Local paths and private references were omitted; some cited materials are not included.
+Start with the topic index below. When reading a note, check its assumptions, scope, and verification record before relying on its conclusion. Selected Lean files are available in the [Lean supplement](lean/README.md). Large computation datasets are not included. Local paths and private references were omitted; some cited materials are not included.
 
 To add a note, copy the [research note template](NOTE-TEMPLATE.md).
 
@@ -12,7 +12,7 @@ To add a note, copy the [research note template](NOTE-TEMPLATE.md).
 
 代数幾何・解析的整数論の研究ノートと、小規模な検算例をまとめた公開アーカイブです。条件付きの議論、不成立だった経路、個別候補への反例、訂正も収録しています。Hodge予想や一般化Riemann予想の解決を報告するものではありません。
 
-下の目次から分野を選び、各ノートの仮定・適用範囲・検証記録を確認してください。このアーカイブにLeanソースと大規模計算データは含みません。ローカルパスと非公開参照は省略しており、本文に出る資料の一部は未収録です。
+下の目次から分野を選び、各ノートの仮定・適用範囲・検証記録を確認してください。一部のLeanソースは[Lean補遺](lean/README.md)に収録しています。大規模計算データは含みません。ローカルパスと非公開参照は省略しており、本文に出る資料の一部は未収録です。
 
 新しいノートを追加するときは、[研究ノートのテンプレート](NOTE-TEMPLATE.md)をコピーしてください。
 
