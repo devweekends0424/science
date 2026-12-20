@@ -22,6 +22,6 @@ lake exe cache get
 lake build
 ```
 
-The exported files have been statically checked for private imports and obvious placeholders. A fresh kernel build of this public copy has not been recorded; the setup above is a reproduction recipe, not a verification receipt.
+The exported files have been statically checked for private imports and obvious placeholders. All three public files were built with Lean 4.35.0 on macOS arm64. The [compiled modules](compiled/lean-4.35.0) were scanned for paths and personal identifiers, then imported in a separate smoke test. Mathlib is still required; these are version-specific build outputs, not a standalone package. SHA-256 checksums are included.
 
-公開用コピーは非公開の依存や明示的な未証明プレースホルダーがないか静的に確認しました。この公開版のカーネル再検証は未実施です。
+公開用コピーは非公開の依存や明示的な未証明プレースホルダーがないか静的に確認しました。公開版の3本をLean 4.35.0（macOS arm64）でビルドしました。[コンパイル済みファイル](compiled/lean-4.35.0)はパス・個人識別子の検査と、別ファイルからの読み込み確認を通過しています。Mathlibは別途必要です。SHA-256照合用ファイルを同梱しています。
