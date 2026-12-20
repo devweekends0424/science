@@ -1,10 +1,32 @@
-# 数学研究アーカイブ
+# Mathematics Research Archive / 数学研究アーカイブ
 
-This archive is a selected, redacted research snapshot. Historical proof statuses, conditional claims, and exclusions should not be read as independent verification. Internal paths and identifiers are omitted; some references point to materials not included here. The archive does not contain Lean source files.
+## English
 
-公開用に内部名・私的なリンク・環境依存のパスを除いた研究ノートと検算例です。既存の公開ノートとは別に置いています。仮定、反例、未解決、候補棄却、訂正は当時の証明状態のままです。Hodge予想やGRHの解決報告ではありません。
+This archive contains selected research notes and small verification examples in algebraic geometry and analytic number theory. It includes conditional arguments, failed approaches, counterexamples to specific candidates, and corrections. It does not claim a resolution of the Hodge conjecture or the generalized Riemann hypothesis.
 
-新たなLean検証は行っていません。この公開スナップショットに `.lean` ソースや大規模計算データは含みません。本文に残る未収録の参照は、独立に検証できることを意味しません。
+Start with the topic index below. When reading a note, check its assumptions, scope, and verification record before relying on its conclusion. The archive contains no Lean source files or large computation datasets. Local paths and private references were omitted; some cited materials are not included.
+
+To add a note, copy the [research note template](NOTE-TEMPLATE.md).
+
+## 日本語
+
+代数幾何・解析的整数論の研究ノートと、小規模な検算例をまとめた公開アーカイブです。条件付きの議論、不成立だった経路、個別候補への反例、訂正も収録しています。Hodge予想や一般化Riemann予想の解決を報告するものではありません。
+
+下の目次から分野を選び、各ノートの仮定・適用範囲・検証記録を確認してください。このアーカイブにLeanソースと大規模計算データは含みません。ローカルパスと非公開参照は省略しており、本文に出る資料の一部は未収録です。
+
+新しいノートを追加するときは、[研究ノートのテンプレート](NOTE-TEMPLATE.md)をコピーしてください。
+
+## Status guide / 状態の読み方
+
+| Status | Meaning / 意味 |
+| --- | --- |
+| OPEN | Unresolved. / 未解決。 |
+| CONDITIONAL | Depends on a stated hypothesis or unproved input. / 明記した仮定または未証明の入力に依存。 |
+| PROVED | A proof is given for the stated scope; independent review is separate. / 記載した範囲の証明を提示。独立検証とは別。 |
+| FORMALLY_VERIFIED | Only the stated formal artifact has passed a kernel check. / 対象として明記した形式化成果物がカーネル検証を通過。 |
+| NUMERICAL | Computational evidence, not a general proof. / 数値的証拠。一般の証明ではない。 |
+| COUNTEREXAMPLE | Refutes the specified claim or candidate only. / 指定された主張・候補に対する反例。 |
+| SUPERSEDED / RETRACTED | Replaced or withdrawn; consult the revision record. / 更新版に置換、または撤回。改訂記録を参照。 |
 
 ## Dickson / Half-Spin (146)
 
