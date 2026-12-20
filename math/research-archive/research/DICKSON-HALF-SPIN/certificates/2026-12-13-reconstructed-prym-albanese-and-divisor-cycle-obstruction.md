@@ -1,0 +1,139 @@
+# DICKSON-HALF-SPIN / reconstructed Prym Albanese and divisor-cycle obstruction
+
+**Status:** for the explicitly reconstructed relative Prym used in G2, the
+smooth projective compactification has no nonconstant morphism to any fixed
+abelian variety. Consequently the Poincare-pullback construction is zero on
+this chosen `Pbar`. More generally, every codimension-four class generated
+by divisor products on `Pbar x B` has zero action from `H^{2,0}(Pbar)` to the
+half-spin mixed target. This excludes two construction templates only; the
+required G3 cycle remains `OPEN`.
+
+## 1. Prym variation has no invariant first cohomology
+
+Write
+
+`F(X,u)=a(X)+b(X)u`, `a(X)=X^3+X+1`, `b(X)=X+2`,
+
+and let `C_X` be the genus-three fiber
+
+`H^2=F(X,D7(t))`.
+
+Use `a(X)=(X+2)(X^2-2X+5)-9`. On the finite base change
+`X=z^2-2`, put
+
+`Q(z)=z^4-6z^2+13-9/z^2`, `w=H/z`.
+
+Then the pulled-back family is
+
+`w^2=D7(t)+Q(z)`,
+
+where `Q:P1_z -> P1_q` is a nonconstant rational map. The genus-three
+hyperelliptic family `w^2=D7(t)+q` has seven finite branch points and the
+branch point at infinity. At `q=2` the adjacent branch pairs
+`(1,2),(3,4),(5,6)` collide; at `q=-2` the pairs
+`(2,3),(4,5),(6,7)` collide. Their Picard-Lefschetz logarithms, in the odd
+and even vanishing-cycle basis, have off-diagonal blocks `M` and `-M^T`,
+where
+
+`M=[[1,0,0],[1,1,0],[0,1,1]]`, `det(M)=1`.
+
+Thus the two logarithm kernels intersect trivially. Pullback by `Q` replaces
+each logarithm by a positive ramification multiple, which leaves its kernel
+unchanged. Since `Q` is surjective, the pulled-back `H^1(C_X)` local system
+has no nonzero global monodromy-invariant vector.
+
+The G2 common-cover correspondence `Gamma_alt` maps `H^1(C_X)` into the
+Prym subspace of `H^1(Ctw_X)`. The reconstructed inverse calculation
+`Psi Gamma_alt=I` makes it injective. The connected Prym has dimension three,
+so its `H^1` has rational dimension six, equal to `dim H^1(C_X)`; the map is
+therefore an isomorphism onto the Prym subspace. The Abel pullback
+`j_X^*:H^1(P_X)->H^1(Ctw_X)` identifies `H^1(P_X)` with this same Prym
+subspace. Hence, after the indicated finite base change, the Prym `R^1`
+local system is isomorphic to the genus-three `H^1(C_X)` local system and
+also has no invariant vectors.
+
+## 2. Albanese and Poincare route for this compactification
+
+Let `Pbar` be any smooth projective compactification of this relative Prym
+for which the map to the base extends to a projective morphism
+`pi:Pbar->P1_X`, with the original abelian scheme over its smooth open.
+For a fixed abelian variety `A`, a morphism `phi:Pbar->A` restricts on each
+smooth Prym fiber to a translate of a homomorphism. Its map on `H^1` gives a
+morphism from the constant local system `H^1(A)` to the Prym `R^1` local
+system. Its image must be fixed by monodromy. The invariant space is zero by
+the preceding calculation (an invariant before finite base change would
+remain invariant after it), so every restriction to a smooth fiber is
+constant.
+
+The zero section over the smooth open then shows that `phi` is constant on
+the dense open total space: its value factors through a map from an open
+subset of `P1` to `A`. This map extends over the missing points because `A`
+is proper, and every morphism `P1->A` is constant. Thus `phi` is constant
+on `Pbar`, so `Alb(Pbar)=0`.
+
+In particular, for `B=A_+ x A_-`, any morphism `Pbar->B^vee` is constant.
+The pulled-back normalized Poincare bundle has no mixed
+`H^1(Pbar) x H^1(B)` component, and the candidate
+
+`(1/2) h^2 c1(M)^2 in CH^4(Pbar x B)_Q`
+
+has zero required half-spin action. This extends the earlier candidate-only
+Albanese obstruction to the explicitly reconstructed Prym compactification;
+it does not identify an unrelated historical `Pbar` with this model.
+
+## 3. Divisor-generated cycles also have zero half-spin action
+
+Since `q(Pbar)=0`, Kunneth gives
+
+`H^2(Pbar x B)=H^2(Pbar) x H^0(B) + H^0(Pbar) x H^2(B)`;
+
+there is no `H^1(Pbar) x H^1(B)` divisor component. The class of every
+divisor on `Pbar x B` is therefore a sum of a divisor pulled back from
+`Pbar` and one pulled back from `B`.
+
+Let `Z` be a rational linear combination of products of four such divisor
+classes. Its degree-preserving action `H^2(Pbar)->H^2(B)` only sees the
+Kunneth block
+
+`[Z]_(6,2) in H^6(Pbar) x H^2(B)`.
+
+In a product of four divisor classes, this block has exactly three factors
+from `Pbar` and one factor from `B`. Thus the `H^2(B)` factor is a divisor
+class of Hodge type `(1,1)`. The action of `Z` sends `H^{2,0}(Pbar)` to zero:
+equivalently, a degree-preserving Hodge morphism cannot send a `(2,0)` class
+to that `(1,1)` block. Projection to the mixed half-spin summand remains
+zero. Hence no cycle in the divisor-generated subalgebra of
+`CH^4(Pbar x B)_Q` can realize the required nonzero map.
+
+This includes complete intersections cut by four ambient divisors. It does
+not apply to cycles whose cohomology class is not generated by ambient
+divisors, such as a genuinely special incidence or moduli cycle.
+
+## Consequence for G3
+
+For this reconstructed `Pbar`, the remaining construction must produce a
+non-divisor-generated codimension-four cycle whose
+`H^6(Pbar) x H^2(B)` component survives the exact equalizer projection and
+has nonzero contraction with `I(H^{2,0}(S0))`. The Poincare-line and ambient
+divisor-product templates cannot do this. No such cycle has yet been
+constructed, and no general impossibility is asserted.
+
+- Reconstructed `Pbar` Albanese: `q=0` under the specified smooth projective
+  compactification/fibration binding.
+- Poincare-pullback candidate on this `Pbar`: `ZERO`.
+- Divisor-generated `CH^4(Pbar x B)` candidates: `ZERO` on the required
+  half-spin component.
+- Arbitrary/non-divisor-generated `CH^4(Pbar x B)` and fixed-surface G3:
+  `OPEN`.
+- No withdrawn OpenAI theorem is used. internal workspace remains consumed as
+  `FAILED_UNCONFIRMED`; no retry, Lean, CAS, heavy computation, or other-lane
+  mutation occurred.
+
+## Provenance
+
+This combines the explicit G2 relative-Prym and inverse construction in
+`2026-12-13-reconstructed-g2-internal-split.md` with the branch-collision
+calculation in
+`2026-12-12-dickson-half-spin-relative-jacobian-albanese-obstruction.md`.
+The additional step is the local-system isomorphism from `Gamma_alt` to the
+Prym `H^1`, followed by the divisor Kunneth projection argument above.

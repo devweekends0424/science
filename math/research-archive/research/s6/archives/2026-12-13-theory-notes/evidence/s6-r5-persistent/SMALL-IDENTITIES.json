@@ -1,0 +1,27 @@
+{
+  "gauss_convolution": [
+    -6,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "cyclotomic_permutation_sign": {
+    "1": 1,
+    "2": 1,
+    "3": -1,
+    "4": 1,
+    "5": -1,
+    "6": -1
+  },
+  "D_at_0_plus2_minus2": [
+    31,
+    783,
+    239
+  ],
+  "resultant_at_0": 961,
+  "resultant_at_1": 187137,
+  "fixed_squareclass_representative": -145551
+}
